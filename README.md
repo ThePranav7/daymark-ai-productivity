@@ -2,7 +2,7 @@
 
 A focused task workspace built for the SyncSaS Technologies Graduate Software Engineer Trainee practical assignment. Daymark turns a crowded task list into a calmer, more actionable day.
 
-**Live demo:** To be added after deployment  
+**Live demo:** Not deployed yet  
 **Repository:** https://github.com/ThePranav7/daymark-ai-productivity  
 **SyncSaS Technologies:** [GitHub organization](https://github.com/SyncSasTechnologies)
 
@@ -56,7 +56,7 @@ The default `VITE_DEMO_MODE=true` opens the browser-local demo. To exercise Mong
 
 ## Demo mode
 
-The live preview is configured to be explorable without a database account: choose **Enter demo workspace** on the sign-in screen. Demo tasks are saved in that browser's localStorage and can be reset from the profile menu. Do not use demo mode for private or production data. It is a review mode, not multi-user persistence.
+Set `VITE_DEMO_MODE=true` to make the app explorable without a database account, then choose **Enter demo workspace** on the sign-in screen. Demo tasks are saved in that browser's localStorage and can be reset from the profile menu. Do not use demo mode for private or production data. It is a review mode, not multi-user persistence.
 
 ## API and database documentation
 
