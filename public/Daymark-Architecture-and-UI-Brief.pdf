@@ -258,10 +258,10 @@ BT /F2 8 Tf 0.090 0.140 0.130 rg 1 0 0 1 526 26 Tm (02) Tj ET
 endstream
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R /Annots [11 0 R] >>
 endobj
 10 0 obj
-<< /Length 3883 >>
+<< /Length 3995 >>
 stream
 q
 0.970 0.980 0.960 rg
@@ -323,13 +323,17 @@ BT /F1 8 Tf 0.390 0.450 0.420 rg 1 0 0 1 57 169 Tm (a deterministic mock AI prov
 BT /F1 8 Tf 0.390 0.450 0.420 rg 1 0 0 1 57 155 Tm (the code and describe AI assistance accurately when submitting the assignment.) Tj ET
 BT /F2 8 Tf 0.390 0.450 0.420 rg 1 0 0 1 42 107 Tm (Documentation) Tj ET
 BT /F1 7 Tf 0.090 0.140 0.130 rg 1 0 0 1 42 89 Tm (README.md  /  docs/API.md  /  docs/architecture.md  /  SyncSaS Technologies GitHub organization) Tj ET
+BT /F1 7 Tf 0.090 0.150 0.130 rg 1 0 0 1 42 69 Tm (Live demo: https://daymark-ai-productivity.vercel.app) Tj ET
 q 0.870 0.890 0.860 RG 1 w 42 47 m 553 47 l S Q
 BT /F2 7 Tf 0.390 0.450 0.420 rg 1 0 0 1 42 27 Tm (DAYMARK  /  GRADUATE ENGINEER PRACTICAL) Tj ET
 BT /F2 8 Tf 0.090 0.140 0.130 rg 1 0 0 1 526 26 Tm (03) Tj ET
 endstream
 endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [81 66 271 76] /Border [0 0 0] /A << /S /URI /URI (https://daymark-ai-productivity.vercel.app) >> >>
+endobj
 xref
-0 11
+0 12
 0000000000 65535 f 
 0000000018 00000 n 
 0000000067 00000 n 
@@ -340,9 +344,10 @@ xref
 0000005008 00000 n 
 0000005144 00000 n 
 0000009784 00000 n 
-0000009921 00000 n 
+0000009938 00000 n 
+0000013986 00000 n 
 trailer
-<< /Size 11 /Root 1 0 R >>
+<< /Size 12 /Root 1 0 R >>
 startxref
-13857
+14140
 %%EOF
