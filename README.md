@@ -2,7 +2,7 @@
 
 A focused task workspace built for the SyncSaS Technologies Graduate Software Engineer Trainee practical assignment. Daymark turns a crowded task list into a calmer, more actionable day.
 
-**Live demo:** Not deployed yet  
+**Live demo:** [https://daymark-ai-productivity.vercel.app](https://daymark-ai-productivity.vercel.app)  
 **Repository:** https://github.com/ThePranav7/daymark-ai-productivity  
 **SyncSaS Technologies:** [GitHub organization](https://github.com/SyncSasTechnologies)
 
